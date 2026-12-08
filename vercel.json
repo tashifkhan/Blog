@@ -1,6 +1,10 @@
 {
 	"rewrites": [
 		{
+			"source": "/_va/:match*",
+			"destination": "/_vercel/insights/:match*"
+		},
+		{
 			"source": "/api/:path*",
 			"destination": "/api/index.py"
 		},

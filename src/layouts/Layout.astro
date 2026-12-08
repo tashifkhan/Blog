@@ -67,7 +67,11 @@ const ogImage = ogImagePath.startsWith("http")
 	</head>
 	<body>
 		<PostHog />
-		<Analytics />
+		<Analytics
+			scriptSrc="/_va/script.js"
+			viewEndpoint="/_va/view"
+			eventEndpoint="/_va/event"
+		/>
 		<slot />
 		<script>
 			// Sync theme variables with CSS custom properties
